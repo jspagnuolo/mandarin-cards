@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mandarin Cards</title>
+<meta name="description" content="Offline-first Mandarin flashcards for speaking and listening.">
+<meta name="theme-color" content="#8b2f2f">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Mandarin Cards">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <main id="home" hidden>
+    <header>
+      <p class="eyebrow">Speaking + listening</p>
+      <h1>Mandarin Cards</h1>
+      <p>Pinyin and English first. Characters are optional reference.</p>
+    </header>
+    <p class="netline" id="netline"></p>
+    <ul class="sets" id="sets"></ul>
+
+    <details>
+      <summary>Copy every practice list</summary>
+      <p class="reftip">Copy the phrases marked “Practice again” for use with a tutor or an AI conversation partner.</p>
+      <div class="tools"><button class="btn ghost" id="copyAll">Copy all practice lists</button></div>
+      <textarea class="copyarea" id="copyAllArea" hidden readonly></textarea>
+    </details>
+
+    <details>
+      <summary>Move progress to another device</summary>
+      <p class="reftip">Progress is stored on each device. Export it on one device and import it on another; imports merge by newest card mark.</p>
+      <div class="tools">
+        <button class="btn ghost" id="exportCopy">Copy progress</button>
+        <button class="btn ghost" id="exportFile">Save progress file</button>
+      </div>
+      <textarea class="copyarea" id="importArea" placeholder="Paste progress here…"></textarea>
+      <div class="tools">
+        <button class="btn ghost" id="importBtn">Import</button>
+        <label class="btn ghost filebtn">Choose file…<input type="file" id="importFile" accept=".json,application/json" hidden></label>
+        <span class="hint" id="importMsg"></span>
+      </div>
+    </details>
+
+    <details>
+      <summary>Install and use offline</summary>
+      <ul class="fixes">
+        <li><b>iPhone / iPad:</b> open in Safari, tap Share, then <b>Add to Home Screen</b>.</li>
+        <li><b>Android:</b> open in Chrome, use the menu, then <b>Install app</b>.</li>
+        <li><b>Computer:</b> use the browser's install option or bookmark the page.</li>
+        <li>Card text is cached after the first online visit. Device speech voices determine whether audio works offline.</li>
+      </ul>
+    </details>
+    <p class="sync" id="version"></p>
+  </main>
+
+  <main id="study-view" hidden>
+    <header>
+      <a class="backlink" href="#">← All sets</a>
+      <h1 id="setTitle"></h1>
+      <p id="setSub"></p>
+    </header>
+
+    <section class="controls" aria-label="Deck settings">
+      <div class="row"><span class="lbl">Cards</span><div class="decks" id="deck"></div></div>
+      <div class="row"><span class="lbl">Prompt</span>
+        <div class="seg" id="mode">
+          <button data-v="en">English</button>
+          <button data-v="py">Pinyin</button>
+          <button data-v="audio">Listen</button>
+        </div>
+      </div>
+      <div class="row"><span class="lbl">Session</span>
+        <div class="seg" id="size"><button data-v="10">10 cards</button><button data-v="20">20</button><button data-v="0">All</button><button data-v="miss">Practice only</button></div>
+      </div>
+    </section>
+
+    <div>
+      <div class="status"><span id="count"></span><span id="mix"></span></div>
+      <div class="bar"><i id="barfill"></i></div>
+    </div>
+
+    <div id="study">
+      <div class="stage">
+        <div class="card" id="card" tabindex="0" role="button" aria-label="Flashcard, press to flip">
+          <div class="face front"><div class="top"><span id="fTag"></span><span id="fSrc"></span></div><div class="mid" id="fMid"></div><div class="hint center">Tap outside an audio button to flip</div></div>
+          <div class="face back"><div class="top"><span id="bTag"></span><span id="bSrc"></span></div><div class="mid" id="bMid"></div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="answer" id="answer">
+      <button class="btn flip" id="flipBtn">Show answer<small>Space</small></button>
+      <button class="btn miss" id="missBtn" hidden>Practice again<small>1 or ←</small></button>
+      <button class="btn ok" id="okBtn" hidden>Got it<small>2 or →</small></button>
+    </div>
+
+    <div class="done" id="done" hidden>
+      <h2>Session complete.</h2>
+      <p id="doneMsg"></p>
+      <button class="btn ok" id="againBtn">Start another session</button>
+    </div>
+
+    <p class="keys"><kbd>Space</kbd> flip · <kbd>1</kbd> practice again · <kbd>2</kbd> got it</p>
+
+    <section class="tally" aria-label="Progress on these cards">
+      <div class="p"><b id="tP">0</b><span>Need practice</span></div>
+      <div class="s"><b id="tS">0</b><span>Solid</span></div>
+      <div><b id="tN">0</b><span>Not seen</span></div>
+    </section>
+
+    <div id="refs"></div>
+
+    <details>
+      <summary>Practice list (<span id="pcount">0</span>)</summary>
+      <ul class="plist" id="plist"></ul>
+      <div class="tools">
+        <button class="btn ghost" id="copyBtn">Copy list</button>
+        <button class="btn ghost" id="resetBtn">Reset this set</button>
+        <span id="resetConfirm" hidden class="row"><span class="hint">Erase all marks for this set?</span><button class="btn ghost miss" id="resetYes">Yes, erase</button><button class="btn ghost" id="resetNo">Cancel</button></span>
+      </div>
+      <textarea class="copyarea" id="copyArea" hidden readonly></textarea>
+    </details>
+  </main>
+
+  <main id="loading"><p class="hint center">Loading…</p></main>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

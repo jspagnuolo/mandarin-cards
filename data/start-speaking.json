@@ -1,0 +1,497 @@
+{
+  "id": "start-speaking",
+  "title": "Start speaking",
+  "subtitle": "Tones, conversation repair, introductions, travel, and Tai Chi",
+  "order": 10,
+  "defaultMode": "en",
+  "decks": {
+    "tones": {
+      "name": "Tones",
+      "short": "tone",
+      "kind": "phrase",
+      "color": "c2",
+      "askEn": "Say and identify the tone",
+      "askPy": "Identify the tone and meaning"
+    },
+    "repair": {
+      "name": "When you don't understand",
+      "short": "repair",
+      "kind": "phrase",
+      "color": "c4"
+    },
+    "social": {
+      "name": "Introductions",
+      "short": "social",
+      "kind": "phrase",
+      "color": "c1"
+    },
+    "core": {
+      "name": "Needs & questions",
+      "short": "core",
+      "kind": "phrase",
+      "color": "c3"
+    },
+    "travel": {
+      "name": "Getting around",
+      "short": "travel",
+      "kind": "phrase",
+      "color": "cs"
+    },
+    "taiji": {
+      "name": "Tai Chi bridge",
+      "short": "Tai Chi",
+      "kind": "phrase",
+      "color": "c2"
+    }
+  },
+  "cards": [
+    {
+      "id": "tone-1-ma",
+      "deck": "tones",
+      "pinyin": "mā",
+      "hanzi": "妈",
+      "en": "Tone 1: high and level — mother",
+      "tts": "妈",
+      "note": "Keep the pitch steady; do not let it fall at the end."
+    },
+    {
+      "id": "tone-2-ma",
+      "deck": "tones",
+      "pinyin": "má",
+      "hanzi": "麻",
+      "en": "Tone 2: rising — hemp",
+      "tts": "麻",
+      "note": "Rise toward the upper part of your speaking range."
+    },
+    {
+      "id": "tone-3-ma",
+      "deck": "tones",
+      "pinyin": "mǎ",
+      "hanzi": "马",
+      "en": "Tone 3: low/dipping in isolation — horse",
+      "tts": "马",
+      "note": "In connected speech, the third tone often stays low rather than completing a full dip and rise."
+    },
+    {
+      "id": "tone-4-ma",
+      "deck": "tones",
+      "pinyin": "mà",
+      "hanzi": "骂",
+      "en": "Tone 4: sharply falling — to scold",
+      "tts": "骂",
+      "note": "Begin high and fall decisively without adding a final vowel."
+    },
+    {
+      "id": "tone-0-ma",
+      "deck": "tones",
+      "pinyin": "Nǐ hǎo ma?",
+      "hanzi": "你好吗？",
+      "en": "Neutral-tone question particle: How are you?",
+      "tts": "你好吗",
+      "note": "Listen to the final ma in context. The neutral tone is short and unstressed."
+    },
+    {
+      "id": "tone-nihao",
+      "deck": "tones",
+      "pinyin": "Nǐ hǎo.",
+      "hanzi": "你好。",
+      "en": "Hello.",
+      "tts": "你好",
+      "note": "The lexical spelling stays nǐ hǎo. In speech, the first third tone is normally realized like a rising second tone before the next third tone."
+    },
+    {
+      "id": "repair-dont-understand",
+      "deck": "repair",
+      "pinyin": "Wǒ tīng bù dǒng.",
+      "hanzi": "我听不懂。",
+      "en": "I don't understand what I'm hearing.",
+      "tts": "我听不懂"
+    },
+    {
+      "id": "repair-again",
+      "deck": "repair",
+      "pinyin": "Qǐng zài shuō yí biàn.",
+      "hanzi": "请再说一遍。",
+      "en": "Please say it again.",
+      "tts": "请再说一遍"
+    },
+    {
+      "id": "repair-slower",
+      "deck": "repair",
+      "pinyin": "Qǐng shuō màn yìdiǎn.",
+      "hanzi": "请说慢一点。",
+      "en": "Please speak a little more slowly.",
+      "tts": "请说慢一点"
+    },
+    {
+      "id": "repair-english",
+      "deck": "repair",
+      "pinyin": "Nǐ huì shuō Yīngyǔ ma?",
+      "hanzi": "你会说英语吗？",
+      "en": "Can you speak English?",
+      "tts": "你会说英语吗"
+    },
+    {
+      "id": "repair-little-chinese",
+      "deck": "repair",
+      "pinyin": "Wǒ zhǐ huì shuō yìdiǎn Zhōngwén.",
+      "hanzi": "我只会说一点中文。",
+      "en": "I can speak only a little Chinese.",
+      "tts": "我只会说一点中文"
+    },
+    {
+      "id": "repair-meaning",
+      "deck": "repair",
+      "pinyin": "Zhège shì shénme yìsi?",
+      "hanzi": "这个是什么意思？",
+      "en": "What does this mean?",
+      "tts": "这个是什么意思"
+    },
+    {
+      "id": "repair-how-say",
+      "deck": "repair",
+      "pinyin": "Zhège yòng Zhōngwén zěnme shuō?",
+      "hanzi": "这个用中文怎么说？",
+      "en": "How do you say this in Chinese?",
+      "tts": "这个用中文怎么说"
+    },
+    {
+      "id": "repair-write",
+      "deck": "repair",
+      "pinyin": "Qǐng xiě xiàlai.",
+      "hanzi": "请写下来。",
+      "en": "Please write it down.",
+      "tts": "请写下来"
+    },
+    {
+      "id": "repair-understand",
+      "deck": "repair",
+      "pinyin": "Wǒ míngbai le.",
+      "hanzi": "我明白了。",
+      "en": "I understand now.",
+      "tts": "我明白了"
+    },
+    {
+      "id": "repair-not-understand",
+      "deck": "repair",
+      "pinyin": "Wǒ bù míngbai.",
+      "hanzi": "我不明白。",
+      "en": "I don't understand.",
+      "tts": "我不明白"
+    },
+    {
+      "id": "repair-help",
+      "deck": "repair",
+      "pinyin": "Néng bāng wǒ ma?",
+      "hanzi": "能帮我吗？",
+      "en": "Can you help me?",
+      "tts": "能帮我吗"
+    },
+    {
+      "id": "social-hello",
+      "deck": "social",
+      "pinyin": "Nǐ hǎo.",
+      "hanzi": "你好。",
+      "en": "Hello.",
+      "tts": "你好"
+    },
+    {
+      "id": "social-thanks",
+      "deck": "social",
+      "pinyin": "Xièxie.",
+      "hanzi": "谢谢。",
+      "en": "Thank you.",
+      "tts": "谢谢"
+    },
+    {
+      "id": "social-yourewelcome",
+      "deck": "social",
+      "pinyin": "Bú kèqi.",
+      "hanzi": "不客气。",
+      "en": "You're welcome.",
+      "tts": "不客气",
+      "note": "The dictionary tone of 不 is fourth tone, but it changes to a rising tone before another fourth tone."
+    },
+    {
+      "id": "social-name",
+      "deck": "social",
+      "pinyin": "Wǒ jiào Joe.",
+      "hanzi": "我叫 Joe。",
+      "en": "My name is Joe.",
+      "tts": "我叫 Joe"
+    },
+    {
+      "id": "social-your-name",
+      "deck": "social",
+      "pinyin": "Nǐ jiào shénme míngzi?",
+      "hanzi": "你叫什么名字？",
+      "en": "What is your name?",
+      "tts": "你叫什么名字"
+    },
+    {
+      "id": "social-meet",
+      "deck": "social",
+      "pinyin": "Hěn gāoxìng rènshi nǐ.",
+      "hanzi": "很高兴认识你。",
+      "en": "Nice to meet you.",
+      "tts": "很高兴认识你"
+    },
+    {
+      "id": "social-american",
+      "deck": "social",
+      "pinyin": "Wǒ shì Měiguó rén.",
+      "hanzi": "我是美国人。",
+      "en": "I'm American.",
+      "tts": "我是美国人"
+    },
+    {
+      "id": "social-florida",
+      "deck": "social",
+      "pinyin": "Wǒ cóng Fóluólǐdá lái.",
+      "hanzi": "我从佛罗里达来。",
+      "en": "I'm from Florida.",
+      "tts": "我从佛罗里达来"
+    },
+    {
+      "id": "social-learning",
+      "deck": "social",
+      "pinyin": "Wǒ zài xué Zhōngwén.",
+      "hanzi": "我在学中文。",
+      "en": "I'm learning Chinese.",
+      "tts": "我在学中文"
+    },
+    {
+      "id": "core-want-this",
+      "deck": "core",
+      "pinyin": "Wǒ yào zhège.",
+      "hanzi": "我要这个。",
+      "en": "I want this.",
+      "tts": "我要这个"
+    },
+    {
+      "id": "core-dont-want",
+      "deck": "core",
+      "pinyin": "Wǒ bú yào zhège.",
+      "hanzi": "我不要这个。",
+      "en": "I don't want this.",
+      "tts": "我不要这个",
+      "note": "不 changes from fourth tone to rising tone before 要, which also has a fourth tone."
+    },
+    {
+      "id": "core-water",
+      "deck": "core",
+      "pinyin": "Wǒ xiǎng hē shuǐ.",
+      "hanzi": "我想喝水。",
+      "en": "I would like to drink water.",
+      "tts": "我想喝水"
+    },
+    {
+      "id": "core-need-help",
+      "deck": "core",
+      "pinyin": "Wǒ xūyào bāngzhù.",
+      "hanzi": "我需要帮助。",
+      "en": "I need help.",
+      "tts": "我需要帮助"
+    },
+    {
+      "id": "core-may-i",
+      "deck": "core",
+      "pinyin": "Wǒ kěyǐ jìnlái ma?",
+      "hanzi": "我可以进来吗？",
+      "en": "May I come in?",
+      "tts": "我可以进来吗",
+      "note": "Put an action between kěyǐ and ma."
+    },
+    {
+      "id": "core-have",
+      "deck": "core",
+      "pinyin": "Nǐ yǒu shuǐ ma?",
+      "hanzi": "你有水吗？",
+      "en": "Do you have water?",
+      "tts": "你有水吗",
+      "note": "Put the thing you want to ask about between yǒu and ma."
+    },
+    {
+      "id": "core-restroom",
+      "deck": "core",
+      "pinyin": "Xǐshǒujiān zài nǎlǐ?",
+      "hanzi": "洗手间在哪里？",
+      "en": "Where is the restroom?",
+      "tts": "洗手间在哪里"
+    },
+    {
+      "id": "core-price",
+      "deck": "core",
+      "pinyin": "Zhège duōshao qián?",
+      "hanzi": "这个多少钱？",
+      "en": "How much is this?",
+      "tts": "这个多少钱"
+    },
+    {
+      "id": "core-card",
+      "deck": "core",
+      "pinyin": "Kěyǐ shuākǎ ma?",
+      "hanzi": "可以刷卡吗？",
+      "en": "Can I pay by card?",
+      "tts": "可以刷卡吗"
+    },
+    {
+      "id": "core-no-problem",
+      "deck": "core",
+      "pinyin": "Méi wèntí.",
+      "hanzi": "没问题。",
+      "en": "No problem.",
+      "tts": "没问题"
+    },
+    {
+      "id": "travel-go-here",
+      "deck": "travel",
+      "pinyin": "Wǒ xiǎng qù zhèlǐ.",
+      "hanzi": "我想去这里。",
+      "en": "I would like to go here.",
+      "tts": "我想去这里"
+    },
+    {
+      "id": "travel-address",
+      "deck": "travel",
+      "pinyin": "Qǐng dài wǒ qù zhège dìzhǐ.",
+      "hanzi": "请带我去这个地址。",
+      "en": "Please take me to this address.",
+      "tts": "请带我去这个地址"
+    },
+    {
+      "id": "travel-metro",
+      "deck": "travel",
+      "pinyin": "Dìtiězhàn zài nǎlǐ?",
+      "hanzi": "地铁站在哪里？",
+      "en": "Where is the metro station?",
+      "tts": "地铁站在哪里"
+    },
+    {
+      "id": "travel-which-way",
+      "deck": "travel",
+      "pinyin": "Wǎng nǎbiān zǒu?",
+      "hanzi": "往哪边走？",
+      "en": "Which way should I go?",
+      "tts": "往哪边走"
+    },
+    {
+      "id": "travel-left",
+      "deck": "travel",
+      "pinyin": "Zuǒzhuǎn.",
+      "hanzi": "左转。",
+      "en": "Turn left.",
+      "tts": "左转"
+    },
+    {
+      "id": "travel-right",
+      "deck": "travel",
+      "pinyin": "Yòuzhuǎn.",
+      "hanzi": "右转。",
+      "en": "Turn right.",
+      "tts": "右转"
+    },
+    {
+      "id": "travel-straight",
+      "deck": "travel",
+      "pinyin": "Yìzhí zǒu.",
+      "hanzi": "一直走。",
+      "en": "Go straight.",
+      "tts": "一直走"
+    },
+    {
+      "id": "travel-reservation",
+      "deck": "travel",
+      "pinyin": "Wǒ yǒu yùdìng.",
+      "hanzi": "我有预订。",
+      "en": "I have a reservation.",
+      "tts": "我有预订"
+    },
+    {
+      "id": "travel-lost",
+      "deck": "travel",
+      "pinyin": "Wǒ mílù le.",
+      "hanzi": "我迷路了。",
+      "en": "I'm lost.",
+      "tts": "我迷路了"
+    },
+    {
+      "id": "taiji-taijiquan",
+      "deck": "taiji",
+      "pinyin": "Tàijíquán",
+      "hanzi": "太极拳",
+      "en": "Tai Chi Chuan / Taijiquan",
+      "tts": "太极拳"
+    },
+    {
+      "id": "taiji-qigong",
+      "deck": "taiji",
+      "pinyin": "Qìgōng",
+      "hanzi": "气功",
+      "en": "Qigong",
+      "tts": "气功"
+    },
+    {
+      "id": "taiji-liuhebafa",
+      "deck": "taiji",
+      "pinyin": "Liùhé Bāfǎ",
+      "hanzi": "六合八法",
+      "en": "Liuhebafa",
+      "tts": "六合八法"
+    },
+    {
+      "id": "taiji-demonstrate",
+      "deck": "taiji",
+      "pinyin": "Qǐng gěi wǒ shìfàn yíxià.",
+      "hanzi": "请给我示范一下。",
+      "en": "Please demonstrate it for me.",
+      "tts": "请给我示范一下"
+    },
+    {
+      "id": "taiji-again",
+      "deck": "taiji",
+      "pinyin": "Zài lái yí cì.",
+      "hanzi": "再来一次。",
+      "en": "One more time.",
+      "tts": "再来一次"
+    },
+    {
+      "id": "taiji-slow",
+      "deck": "taiji",
+      "pinyin": "Mànmàn lái.",
+      "hanzi": "慢慢来。",
+      "en": "Take it slowly.",
+      "tts": "慢慢来"
+    },
+    {
+      "id": "taiji-relax",
+      "deck": "taiji",
+      "pinyin": "Fàngsōng.",
+      "hanzi": "放松。",
+      "en": "Relax; release unnecessary tension.",
+      "tts": "放松"
+    },
+    {
+      "id": "taiji-shoulders-elbows",
+      "deck": "taiji",
+      "pinyin": "Chén jiān zhuì zhǒu.",
+      "hanzi": "沉肩坠肘。",
+      "en": "Sink the shoulders; drop the elbows.",
+      "tts": "沉肩坠肘"
+    }
+  ],
+  "refs": [
+    {
+      "title": "How to use the three prompts",
+      "html": "<ul class=\"fixes\"><li><b>English:</b> say the Mandarin before revealing it.</li><li><b>Pinyin:</b> recognize the phrase and check its meaning.</li><li><b>Listen:</b> play the audio without reading, identify it, then reveal the answer.</li></ul>"
+    },
+    {
+      "title": "Pronunciation caution",
+      "html": "<p class=\"reftip\">The audio comes from the Mandarin speech voice on this device. Use it for repetition and listening practice, but use a tutor or a verified native recording to settle pronunciation questions.</p>"
+    },
+    {
+      "title": "Why the characters are present",
+      "html": "<p class=\"reftip\">You are not expected to memorize the characters. They provide a show-to-someone fallback, make text-to-speech more dependable, and preserve the option of learning characters later.</p>"
+    }
+  ]
+}
